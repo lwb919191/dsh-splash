@@ -1,0 +1,11 @@
+# dsh-splash bundle patch.
+#
+# Applied over the dsh-web-app layer. This bundle contributes ONE host row:
+# a minimal Cordis plugin that (a) serves the splash animation assets over the
+# DSH webserver (same-origin /splash/* routes), (b) persists splash settings in
+# ~/.dsh-splash/config.json, and (c) accepts a user-uploaded video for the
+# custom splash screen. The browser half is loaded via the `dsh.client`
+# manifest in package.json.
+- insert:
+    - id: splash
+      name: 'dsh-splash'
